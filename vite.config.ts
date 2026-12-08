@@ -5,6 +5,6 @@ import tailwindcss from '@tailwindcss/vite'
 export default defineConfig({
   plugins: [react(), tailwindcss()],
   preview: {
-    allowedHosts: ['caart-production.up.railway.app'],
+    allowedHosts: ['.up.railway.app'],
   },
 })
