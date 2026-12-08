@@ -1,12 +1,5 @@
-<<<<<<< HEAD
 node_modules/
 dist/
 .env
 .env.*
-=======
-node_modules/
-dist/
-.env
-.env.*
->>>>>>> 1d301344855d0a4a6089a64eb831370cb810a7a0
 !.env.example
